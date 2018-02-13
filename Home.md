@@ -15,7 +15,7 @@ The purpose of this robot is to provide a fun platform for software and hardware
 * 2 motors with configurable control
 * microphone
 * buzzer
-50mAh rechargeable Lithium Polymer battery
+* 50mAh rechargeable Lithium Polymer battery
 
 **Software development options**
 * C, C++, Python or Arduino IDE embedded firmware
