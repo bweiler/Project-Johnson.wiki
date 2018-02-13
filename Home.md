@@ -9,7 +9,7 @@ The purpose of this robot is to provide a fun platform for software and hardware
 * Small things are fun
 
 **It has these hardware features**
-* Nordic Semi nRF52832 microcontroller, it is am ARM Cortex-M4F (hardware floating point)
+* Nordic Semi nRF52832 microcontroller, it is a ARM Cortex-M4F (hardware floating point)
 * Bluetooth Low Energy wireless
 * Distance sensor for detecting objects and distances, included ambient light sensor
 * 2 motors with configurable control
