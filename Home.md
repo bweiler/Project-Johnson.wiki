@@ -34,11 +34,11 @@ The purpose of this robot is to provide a fun platform for software and hardware
 * It's possible to add a gripper for other kinds of projects
 
 **Customization Aspects**
-* Can 3D print a Body of your color, material and design using a template I provide
-* Can put stickers on Body (I could provide template for one of the custom sticker websites)
-* Can be a kit
-* Can paint wheels
-* Is repairable if broken, and battery can be replaced
+* You can 3D print a custom Body of your design, in the color and material you want (I provide a starting template)
+* You can put stickers on the Body (I could provide template for one of the custom sticker websites)
+* It can be a kit
+* You can paint the wheels
+* The robot is repairable if it gets broken (beware the housecat), and the battery can be replaced
 
 
 
