@@ -3,10 +3,10 @@ Welcome to the Project-Johnson wiki!
 The purpose of this robot is to provide a fun platform for software and hardware tinkerers.
 
 **Benefits of tiny robot**
-Uses a small space on your table with your computer
-Easy to store
-Easy to transport
-Small things are fun
+* Uses a small space on your table with your computer
+* Easy to store
+* Easy to transport
+* Small things are fun
 
 **It has these hardware features**
 Nordic Semi nRF52832 BLE chip, Cortex M4F (hardware floating point)
