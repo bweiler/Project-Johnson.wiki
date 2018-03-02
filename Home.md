@@ -21,7 +21,7 @@ The purpose of the tiny robot project is to provide a fun platform for software 
 
 ## Software development options
 
-* C, C++, Python or Arduino IDE embedded firmware
+* Arduino, C, C++, or uPython
 * Apps for smartphones, tablets, also PC's or laptops with BLE included or dongle
 * Whatever else that works
 
