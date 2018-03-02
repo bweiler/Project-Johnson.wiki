@@ -39,7 +39,7 @@ The purpose of the tiny robot project is to provide a fun platform for software 
 
 ## Customization Aspects
 
-* You can 3D print a custom Body of your design, in the color and material you want (I provide a starting template)
+* You can 3D print a custom Body of your design, in the color and material you want (I provide the 3D printing STL design file)
 * You can put stickers on the Body (I could provide template for one of the custom sticker websites)
 * It can be a kit
 * You can paint the wheels
