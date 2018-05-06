@@ -8,4 +8,4 @@ Jumper off, in UART mode.
 
 Jumper to right, manual J-Link mode
 
-![](https://plus.google.com/photos/photo/115757535654587650979/6552369674850560386?authkey=CKXx16q0gu-b4wE)
+https://plus.google.com/photos/photo/115757535654587650979/6552369674850560386?authkey=CKXx16q0gu-b4wE
