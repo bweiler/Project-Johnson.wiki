@@ -17,7 +17,7 @@ The purpose of the tiny robot project is to provide a fun platform for software 
 * 2 motors with configurable control
 * microphone
 * buzzer
-* 50mAh rechargeable Lithium Polymer battery
+* 60mAh rechargeable Lithium Polymer battery with protection circuit
 
 ## Software development options
 
